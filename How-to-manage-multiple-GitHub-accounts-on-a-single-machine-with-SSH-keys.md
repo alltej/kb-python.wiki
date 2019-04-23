@@ -44,13 +44,13 @@ Add the keys to the ssh-agent:
 
 Make configuration entries for the relevant GitHub accounts similar to the one below in your `~/.ssh/config` file:
 
-   `#Personal account, - the default config`
+   `Personal account, - the default config`
     Host github.com
        HostName github.com
        User git
        IdentityFile ~/.ssh/id_rsa
 
-   `#Work account`
+   `Work account`
     Host work-uname.github.com  
        HostName github.com
        User git
