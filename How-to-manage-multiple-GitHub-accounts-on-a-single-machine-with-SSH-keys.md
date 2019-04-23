@@ -44,17 +44,17 @@ Add the keys to the ssh-agent:
 
 Make configuration entries for the relevant GitHub accounts similar to the one below in your `~/.ssh/config` file:
 
-`# Personal account, - the default config
-Host github.com
-   HostName github.com
-   User git
-   IdentityFile ~/.ssh/id_rsa
+> `# Personal account, - the default config
+> Host github.com
+>    HostName github.com
+>    User git
+>    IdentityFile ~/.ssh/id_rsa`
 
-# Work account
-Host work-uname.github.com  
-   HostName github.com
-   User git
-   IdentityFile ~/.ssh/id_rsa_work`
+> `# Work account
+> Host work-uname.github.com  
+>    HostName github.com
+>    User git
+>    IdentityFile ~/.ssh/id_rsa_work`
 
 5. **Setting the git remote Url for the local repositories**
 
